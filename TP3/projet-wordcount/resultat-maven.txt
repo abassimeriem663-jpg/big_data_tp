@@ -1,0 +1,137 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24954 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[INFO] 
+[INFO] ------------------< org.esenhadoop:projet-wordcount >-------------------
+[INFO] Building projet-wordcount 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots.https (prefixes-apache.snapshots.https.txt)
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[WARNING] 2 problems were encountered while building the effective model for org.apache.yetus:audience-annotations:jar:0.5.0 during dependency collection step for project (use -X to see details)
+[INFO] 
+[INFO] --- dependency:3.11.0:resolve (default-cli) @ projet-wordcount ---
+[INFO] Can't extract module name from htrace-core4-4.1.0-incubating.jar: Provider class com.fasterxml.jackson.core.JsonFactory not in module
+[INFO] Can't extract module name from dnsjava-2.1.7.jar: lookup.class found in top-level directory (unnamed package not allowed in module)
+[INFO] Can't extract module name from hadoop-mapreduce-client-jobclient-3.2.2.jar: Provider class org.apache.hadoop.mapreduce.v2.security.client.ClientHSSecurityInfo not in module
+[INFO] 
+[INFO] The following files have been resolved:
+[INFO]    org.apache.hadoop:hadoop-common:jar:3.2.2:compile -- module hadoop.common (auto)
+[INFO]    org.apache.hadoop:hadoop-annotations:jar:3.2.2:compile -- module hadoop.annotations (auto)
+[INFO]    com.google.guava:guava:jar:27.0-jre:compile -- module com.google.common [auto]
+[INFO]    com.google.guava:failureaccess:jar:1.0:compile -- module failureaccess (auto)
+[INFO]    com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava:compile -- module listenablefuture (auto)
+[INFO]    org.checkerframework:checker-qual:jar:2.5.2:compile -- module checker.qual (auto)
+[INFO]    com.google.errorprone:error_prone_annotations:jar:2.2.0:compile -- module error.prone.annotations (auto)
+[INFO]    com.google.j2objc:j2objc-annotations:jar:1.1:compile -- module j2objc.annotations (auto)
+[INFO]    org.codehaus.mojo:animal-sniffer-annotations:jar:1.17:compile -- module animal.sniffer.annotations (auto)
+[INFO]    commons-cli:commons-cli:jar:1.2:compile -- module commons.cli (auto)
+[INFO]    org.apache.commons:commons-math3:jar:3.1.1:compile -- module commons.math3 (auto)
+[INFO]    org.apache.httpcomponents:httpclient:jar:4.5.13:compile -- module org.apache.httpcomponents.httpclient [auto]
+[INFO]    org.apache.httpcomponents:httpcore:jar:4.4.13:compile -- module org.apache.httpcomponents.httpcore [auto]
+[INFO]    commons-codec:commons-codec:jar:1.11:compile -- module org.apache.commons.codec [auto]
+[INFO]    commons-io:commons-io:jar:2.5:compile -- module commons.io (auto)
+[INFO]    commons-net:commons-net:jar:3.6:compile -- module commons.net (auto)
+[INFO]    commons-collections:commons-collections:jar:3.2.2:compile -- module commons.collections (auto)
+[INFO]    javax.servlet:javax.servlet-api:jar:3.1.0:compile -- module javax.servlet.api (auto)
+[INFO]    javax.activation:javax.activation-api:jar:1.2.0:runtime -- module java.activation [auto]
+[INFO]    org.eclipse.jetty:jetty-server:jar:9.4.20.v20190813:compile -- module org.eclipse.jetty.server [auto]
+[INFO]    org.eclipse.jetty:jetty-http:jar:9.4.20.v20190813:compile -- module org.eclipse.jetty.http [auto]
+[INFO]    org.eclipse.jetty:jetty-io:jar:9.4.20.v20190813:compile -- module org.eclipse.jetty.io [auto]
+[INFO]    org.eclipse.jetty:jetty-util:jar:9.4.20.v20190813:compile -- module org.eclipse.jetty.util [auto]
+[INFO]    org.eclipse.jetty:jetty-servlet:jar:9.4.20.v20190813:compile -- module org.eclipse.jetty.servlet [auto]
+[INFO]    org.eclipse.jetty:jetty-security:jar:9.4.20.v20190813:compile -- module org.eclipse.jetty.security [auto]
+[INFO]    org.eclipse.jetty:jetty-webapp:jar:9.4.20.v20190813:compile -- module org.eclipse.jetty.webapp [auto]
+[INFO]    org.eclipse.jetty:jetty-xml:jar:9.4.20.v20190813:compile -- module org.eclipse.jetty.xml [auto]
+[INFO]    javax.servlet.jsp:jsp-api:jar:2.1:runtime -- module jsp.api (auto)
+[INFO]    com.sun.jersey:jersey-core:jar:1.19:compile -- module jersey.core (auto)
+[INFO]    javax.ws.rs:jsr311-api:jar:1.1.1:compile -- module jsr311.api (auto)
+[INFO]    com.sun.jersey:jersey-servlet:jar:1.19:compile -- module jersey.servlet (auto)
+[INFO]    com.sun.jersey:jersey-json:jar:1.19:compile -- module jersey.json (auto)
+[INFO]    org.codehaus.jettison:jettison:jar:1.1:compile -- module jettison (auto)
+[INFO]    com.sun.xml.bind:jaxb-impl:jar:2.2.3-1:compile -- module jaxb.impl (auto)
+[INFO]    org.codehaus.jackson:jackson-core-asl:jar:1.9.2:compile -- module jackson.core.asl (auto)
+[INFO]    org.codehaus.jackson:jackson-mapper-asl:jar:1.9.2:compile -- module jackson.mapper.asl (auto)
+[INFO]    org.codehaus.jackson:jackson-jaxrs:jar:1.9.2:compile -- module jackson.jaxrs (auto)
+[INFO]    org.codehaus.jackson:jackson-xc:jar:1.9.2:compile -- module jackson.xc (auto)
+[INFO]    com.sun.jersey:jersey-server:jar:1.19:compile -- module jersey.server (auto)
+[INFO]    commons-logging:commons-logging:jar:1.1.3:compile -- module commons.logging (auto)
+[INFO]    log4j:log4j:jar:1.2.17:compile -- module log4j (auto)
+[INFO]    commons-beanutils:commons-beanutils:jar:1.9.4:compile -- module commons.beanutils (auto)
+[INFO]    org.apache.commons:commons-configuration2:jar:2.1.1:compile -- module commons.configuration2 (auto)
+[INFO]    org.apache.commons:commons-lang3:jar:3.7:compile -- module org.apache.commons.lang3 [auto]
+[INFO]    org.apache.commons:commons-text:jar:1.4:compile -- module org.apache.commons.text [auto]
+[INFO]    org.slf4j:slf4j-api:jar:1.7.25:compile -- module slf4j.api (auto)
+[INFO]    org.slf4j:slf4j-log4j12:jar:1.7.25:compile -- module slf4j.log4j12 (auto)
+[INFO]    org.apache.avro:avro:jar:1.7.7:compile -- module avro (auto)
+[INFO]    com.thoughtworks.paranamer:paranamer:jar:2.3:compile -- module paranamer (auto)
+[INFO]    org.xerial.snappy:snappy-java:jar:1.0.5:compile -- module snappy.java (auto)
+[INFO]    com.google.re2j:re2j:jar:1.1:compile -- module re2j (auto)
+[INFO]    com.google.protobuf:protobuf-java:jar:2.5.0:compile -- module protobuf.java (auto)
+[INFO]    com.google.code.gson:gson:jar:2.2.4:compile -- module gson (auto)
+[INFO]    org.apache.hadoop:hadoop-auth:jar:3.2.2:compile -- module hadoop.auth (auto)
+[INFO]    com.nimbusds:nimbus-jose-jwt:jar:7.9:compile -- module nimbus.jose.jwt (auto)
+[INFO]    com.github.stephenc.jcip:jcip-annotations:jar:1.0-1:compile -- module jcip.annotations (auto)
+[INFO]    net.minidev:json-smart:jar:2.3:compile -- module json.smart (auto)
+[INFO]    net.minidev:accessors-smart:jar:1.2:compile -- module accessors.smart (auto)
+[INFO]    org.ow2.asm:asm:jar:5.0.4:compile -- module asm (auto)
+[INFO]    org.apache.curator:curator-framework:jar:2.13.0:compile -- module curator.framework (auto)
+[INFO]    com.jcraft:jsch:jar:0.1.55:compile -- module jsch (auto)
+[INFO]    org.apache.curator:curator-client:jar:2.13.0:compile -- module curator.client (auto)
+[INFO]    org.apache.curator:curator-recipes:jar:2.13.0:compile -- module curator.recipes (auto)
+[INFO]    com.google.code.findbugs:jsr305:jar:3.0.2:compile -- module jsr305 (auto)
+[INFO]    org.apache.htrace:htrace-core4:jar:4.1.0-incubating:compile
+[INFO]    org.apache.zookeeper:zookeeper:jar:3.4.13:compile -- module zookeeper (auto)
+[INFO]    jline:jline:jar:0.9.94:compile -- module jline (auto)
+[INFO]    org.apache.yetus:audience-annotations:jar:0.5.0:compile -- module audience.annotations (auto)
+[INFO]    org.apache.commons:commons-compress:jar:1.19:compile -- module org.apache.commons.compress [auto]
+[INFO]    org.apache.kerby:kerb-simplekdc:jar:1.0.1:compile -- module kerb.simplekdc (auto)
+[INFO]    org.apache.kerby:kerb-client:jar:1.0.1:compile -- module kerb.client (auto)
+[INFO]    org.apache.kerby:kerby-config:jar:1.0.1:compile -- module kerby.config (auto)
+[INFO]    org.apache.kerby:kerb-core:jar:1.0.1:compile -- module kerb.core (auto)
+[INFO]    org.apache.kerby:kerby-pkix:jar:1.0.1:compile -- module kerby.pkix (auto)
+[INFO]    org.apache.kerby:kerby-asn1:jar:1.0.1:compile -- module kerby.asn1 (auto)
+[INFO]    org.apache.kerby:kerby-util:jar:1.0.1:compile -- module kerby.util (auto)
+[INFO]    org.apache.kerby:kerb-common:jar:1.0.1:compile -- module kerb.common (auto)
+[INFO]    org.apache.kerby:kerb-crypto:jar:1.0.1:compile -- module kerb.crypto (auto)
+[INFO]    org.apache.kerby:kerb-util:jar:1.0.1:compile -- module kerb.util (auto)
+[INFO]    org.apache.kerby:token-provider:jar:1.0.1:compile -- module token.provider (auto)
+[INFO]    org.apache.kerby:kerb-admin:jar:1.0.1:compile -- module kerb.admin (auto)
+[INFO]    org.apache.kerby:kerb-server:jar:1.0.1:compile -- module kerb.server (auto)
+[INFO]    org.apache.kerby:kerb-identity:jar:1.0.1:compile -- module kerb.identity (auto)
+[INFO]    org.apache.kerby:kerby-xdr:jar:1.0.1:compile -- module kerby.xdr (auto)
+[INFO]    com.fasterxml.jackson.core:jackson-databind:jar:2.9.10.4:compile -- module com.fasterxml.jackson.databind [auto]
+[INFO]    com.fasterxml.jackson.core:jackson-annotations:jar:2.9.10:compile -- module com.fasterxml.jackson.annotation [auto]
+[INFO]    com.fasterxml.jackson.core:jackson-core:jar:2.9.10:compile -- module com.fasterxml.jackson.core [auto]
+[INFO]    org.codehaus.woodstox:stax2-api:jar:3.1.4:compile -- module stax2.api (auto)
+[INFO]    com.fasterxml.woodstox:woodstox-core:jar:5.0.3:compile -- module woodstox.core (auto)
+[INFO]    dnsjava:dnsjava:jar:2.1.7:compile
+[INFO]    org.apache.hadoop:hadoop-mapreduce-client-core:jar:3.2.2:compile -- module hadoop.mapreduce.client.core (auto)
+[INFO]    org.apache.hadoop:hadoop-yarn-client:jar:3.2.2:compile -- module hadoop.yarn.client (auto)
+[INFO]    org.apache.hadoop:hadoop-yarn-api:jar:3.2.2:compile -- module hadoop.yarn.api (auto)
+[INFO]    org.apache.hadoop:hadoop-yarn-common:jar:3.2.2:compile -- module hadoop.yarn.common (auto)
+[INFO]    javax.xml.bind:jaxb-api:jar:2.2.11:compile -- module jaxb.api (auto)
+[INFO]    com.sun.jersey:jersey-client:jar:1.19:compile -- module jersey.client (auto)
+[INFO]    com.google.inject:guice:jar:4.0:compile -- module guice (auto)
+[INFO]    javax.inject:javax.inject:jar:1:compile -- module javax.inject (auto)
+[INFO]    aopalliance:aopalliance:jar:1.0:compile -- module aopalliance (auto)
+[INFO]    com.sun.jersey.contribs:jersey-guice:jar:1.19:compile -- module jersey.guice (auto)
+[INFO]    com.fasterxml.jackson.module:jackson-module-jaxb-annotations:jar:2.9.10:compile -- module com.fasterxml.jackson.module.jaxb [auto]
+[INFO]    com.fasterxml.jackson.jaxrs:jackson-jaxrs-json-provider:jar:2.9.10:compile -- module com.fasterxml.jackson.jaxrs.json [auto]
+[INFO]    com.fasterxml.jackson.jaxrs:jackson-jaxrs-base:jar:2.9.10:compile -- module jackson.jaxrs.base (auto)
+[INFO]    org.apache.hadoop:hadoop-hdfs-client:jar:3.2.2:compile -- module hadoop.hdfs.client (auto)
+[INFO]    com.squareup.okhttp:okhttp:jar:2.7.5:compile -- module okhttp (auto)
+[INFO]    com.squareup.okio:okio:jar:1.6.0:compile -- module okio (auto)
+[INFO]    com.google.inject.extensions:guice-servlet:jar:4.0:compile -- module guice.servlet (auto)
+[INFO]    io.netty:netty:jar:3.10.6.Final:compile -- module netty (auto)
+[INFO]    org.apache.hadoop:hadoop-mapreduce-client-jobclient:jar:3.2.2:compile
+[INFO]    org.apache.hadoop:hadoop-mapreduce-client-common:jar:3.2.2:compile -- module hadoop.mapreduce.client.common (auto)
+[INFO]    junit:junit:jar:4.11:test -- module junit (auto)
+[INFO]    org.hamcrest:hamcrest-core:jar:1.3:test -- module hamcrest.core (auto)
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.910 s
+[INFO] Finished at: 2026-12-18T22:34:10Z
+[INFO] ------------------------------------------------------------------------
